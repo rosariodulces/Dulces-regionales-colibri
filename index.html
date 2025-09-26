@@ -19,26 +19,26 @@
             --dark: #4e443a;
             /* --colibri-accent: #14b8a6; /* Tailwind teal-500 - can be defined here if used extensively in custom CSS */
         }
-        
+
         body {
             font-family: 'Poppins', sans-serif;
             background-color: var(--light);
             color: var(--dark);
             background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none" stroke="%23fef3c7" stroke-width="0.5" opacity="0.3"/></svg>');
         }
-        
+
         h1, h2, h3, h4 {
             font-family: 'Playfair Display', serif;
             font-weight: 800;
         }
-        
+
         .hero-section {
             background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://i.imgur.com/jL01ugh.jpeg'); /* Using existing hero image */
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
         }
-        
+
         .card {
             transition: all 0.3s ease;
             overflow: hidden;
@@ -46,22 +46,22 @@
             border-radius: 16px; /* Tailwind: rounded-2xl */
             box-shadow: 0 10px 20px rgba(180, 83, 9, 0.1); /* Tailwind: shadow-lg with custom color */
         }
-        
+
         .card:hover {
             transform: translateY(-8px);
             box-shadow: 0 15px 30px rgba(180, 83, 9, 0.2); /* Tailwind: shadow-xl with custom color */
         }
-        
+
         .card-image {
             height: 220px;
             object-fit: cover;
             transition: transform 0.5s ease;
         }
-        
+
         .card:hover .card-image {
             transform: scale(1.05);
         }
-        
+
         .card::before {
             content: '';
             position: absolute;
@@ -74,11 +74,11 @@
             opacity: 0;
             transition: opacity 0.3s ease;
         }
-        
+
         .card:hover::before {
             opacity: 1;
         }
-        
+
         .feature-card {
             background: linear-gradient(135deg, #fef3c7 0%, #ffedd5 100%);
             border-radius: 16px; /* rounded-2xl */
@@ -87,12 +87,12 @@
             transition: all 0.3s ease;
             border: 1px solid rgba(180, 83, 9, 0.1);
         }
-        
+
         .feature-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 15px 30px rgba(180, 83, 9, 0.15);
         }
-        
+
         .feature-card::after {
             content: '';
             position: absolute;
@@ -102,7 +102,7 @@
             height: 4px;
             background: linear-gradient(to right, var(--primary), var(--secondary));
         }
-        
+
         .chart-container {
             position: relative;
             width: 100%;
@@ -111,12 +111,12 @@
             margin-right: auto;
             height: 380px; /* Adjusted for better radar chart display */
         }
-        
+
         .nav-link {
             position: relative;
             padding-bottom: 5px;
         }
-        
+
         .nav-link::after {
             content: '';
             position: absolute;
@@ -127,22 +127,22 @@
             background: var(--secondary);
             transition: width 0.3s ease;
         }
-        
+
         .nav-link:hover::after {
             width: 100%;
         }
-        
+
         .modal {
             opacity: 0;
             visibility: hidden;
             transition: all 0.3s ease;
         }
-        
+
         .modal.active {
             opacity: 1;
             visibility: visible;
         }
-        
+
         .floating-action {
             position: fixed;
             bottom: 30px;
@@ -160,18 +160,18 @@
             transition: all 0.3s ease;
             animation: pulse 2s infinite;
         }
-        
+
         .floating-action:hover {
             transform: scale(1.1);
             box-shadow: 0 8px 20px rgba(180, 83, 9, 0.6);
         }
-        
+
         @keyframes pulse {
             0% { box-shadow: 0 0 0 0 rgba(180, 83, 9, 0.7); }
             70% { box-shadow: 0 0 0 15px rgba(180, 83, 9, 0); }
             100% { box-shadow: 0 0 0 0 rgba(180, 83, 9, 0); }
         }
-        
+
         .loader {
             border: 4px solid #f3f3f3; /* light grey */
             border-top: 4px solid var(--primary); /* primary color */
@@ -181,19 +181,19 @@
             animation: spin 1s linear infinite;
             margin: 5px auto; /* Adjusted margin for better centering */
         }
-        
+
         @keyframes spin {
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-        
+
         .btn-primary {
             background: linear-gradient(to right, var(--primary), var(--accent));
             transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
         }
-        
+
         .btn-primary::after {
             content: '';
             position: absolute;
@@ -204,7 +204,7 @@
             background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
             transition: all 0.6s ease;
         }
-        
+
         .btn-primary:hover::after {
             left: 100%;
         }
@@ -264,7 +264,7 @@
                 </div>
             </div>
         </div>
-        
+
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-4 absolute w-full shadow-lg">
             <a href="#dulces" class="block py-2 text-amber-900 font-medium">Dulces</a>
@@ -300,7 +300,7 @@
                 <div class="h-1 w-24 bg-amber-500 mx-auto mb-6"></div>
                 <p class="text-lg text-gray-700">Cada dulce es una expresión de nuestra tradición y amor por la repostería artesanal. Descubre el sabor auténtico de Sonora en cada bocado.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
                 <!-- Feature Card 1: Local Ingredients -->
                 <div class="feature-card p-8">
@@ -310,7 +310,7 @@
                     <h3 class="text-2xl font-bold mb-3 text-amber-800">Ingredientes Locales</h3>
                     <p class="text-gray-600">Usamos piloncillo, maíz y frutas de la región para garantizar un sabor auténtico.</p>
                 </div>
-                
+
                 <!-- Feature Card 2: Handmade -->
                 <div class="feature-card p-8">
                     <div class="text-amber-600 text-5xl mb-6">
@@ -319,7 +319,7 @@
                     <h3 class="text-2xl font-bold mb-3 text-amber-800">Hechos a Mano</h3>
                     <p class="text-gray-600">Cada dulce es preparado con dedicación para asegurar la calidad que nos distingue.</p>
                 </div>
-                
+
                 <!-- Feature Card 3: Ideal for Gifting -->
                 <div class="feature-card p-8">
                     <div class="text-amber-600 text-5xl mb-6">
@@ -360,7 +360,7 @@
                 </div>
             </div>
         </section>
-        
+
         <!-- Gemini Gift Basket Name Generator Section -->
         <section id="gemini-gift-basket" class="mb-24">
             <div class="max-w-4xl mx-auto bg-gradient-to-r from-amber-50 to-yellow-50 p-8 rounded-2xl shadow-lg">
@@ -422,7 +422,7 @@
                 <div class="h-1 w-24 bg-amber-500 mx-auto mb-6"></div>
                 <p class="text-lg text-gray-700">Nuestro secreto es simple: usamos ingredientes de la mejor calidad y el cariño de una receta casera. Creemos en el valor de lo auténtico y artesanal para ofrecerte una experiencia de sabor inolvidable.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <!-- Image related to Sonoran baking tradition -->
                 <div>
@@ -446,7 +446,7 @@
             </div>
         </section>
     </main>
-    
+
     <!-- Footer and Contact Section -->
     <footer id="contacto" class="bg-gradient-to-r from-amber-800 to-amber-900 text-white py-20 px-4 relative overflow-hidden">
         <div class="absolute inset-0 opacity-10 pattern"></div>
@@ -455,7 +455,7 @@
                 <h2 class="text-4xl md:text-5xl font-bold mb-6">¿Listo para tu Pedido?</h2>
                 <div class="h-1 w-24 bg-amber-400 mx-auto mb-8"></div>
                 <p class="text-xl mb-10 text-amber-100 max-w-2xl mx-auto">Contáctame directamente para hacer tu pedido, consultar sobre nuestros productos o preparar una canasta de regalo personalizada.</p>
-                
+
                 <!-- Contact Information Card -->
                 <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl inline-block max-w-md w-full">
                     <p class="text-2xl font-bold mb-2">Rosario Rodriguez</p>
@@ -464,7 +464,7 @@
                         <a href="tel:+526621008563" id="phone-number-link" class="block text-3xl font-bold tracking-wider mb-2 hover:text-amber-300 transition-colors">
                             <span id="phone-number-text">+52 662 100 8563</span>
                         </a>
-                        
+
                         <!-- Copy Phone Number Button -->
                         <button id="copy-button" class="bg-amber-500 text-white font-bold py-3 px-8 rounded-full hover:bg-amber-600 transition-colors duration-300 shadow-lg w-full sm:w-auto">
                             <i class="fas fa-copy mr-2"></i> Copiar Teléfono
@@ -477,7 +477,7 @@
                         </a>
                     </div>
                 </div>
-                
+
                 <!-- Social Media Links -->
                 <div class="mt-16 flex justify-center space-x-6">
                     <a href="https://facebook.com/deliciassonorensesrosario" target="_blank" rel="noopener noreferrer" class="text-amber-200 hover:text-white text-2xl" aria-label="Facebook de Delicias Sonorenses Colibrí">
@@ -505,7 +505,7 @@
             <h3 id="modal-title" class="text-3xl font-bold mb-4 text-amber-900"></h3>
             <!-- Modal Description -->
             <p id="modal-description" class="mb-6 text-gray-700 text-lg"></p>
-            
+
             <!-- Appeal and Presentation Sections -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 <div class="bg-amber-50 p-4 rounded-xl">
@@ -517,7 +517,7 @@
                     <p id="modal-presentation" class="text-gray-700"></p>
                 </div>
             </div>
-            
+
             <!-- Simulated AI Suggestion Buttons and Output Areas -->
             <div class="space-y-4 mt-6">
                 <!-- Button for Pairing/Occasion Suggestions -->
@@ -550,7 +550,7 @@
                 appeal: "Un dulce sencillo y popular entre todas las edades. Su sabor a maíz tostado y piloncillo es inconfundible y te transportará a tu infancia.",
                 presentation: "Disfrutar como un snack a cualquier hora, en bolsitas individuales o conos de papel para compartir en fiestas y reuniones.",
                 scores: { "Crujiente": 5, "Suave": 1, "Intensidad Dulce": 3, "Tradicional": 5, "Textura Chiclosa": 1 },
-                imageUrl: "https://i.imgur.com/jLc8XO2.jpeg" 
+                imageUrl: "https://i.imgur.com/jLc8XO2.jpeg"
             },
             {
                 name: "Pipitorias",
@@ -558,7 +558,7 @@
                 appeal: "Es el snack perfecto para recargar energía. La combinación de semillas tostadas con el dulce del caramelo es simplemente adictiva.",
                 presentation: "Llevar contigo como una barra energética, o para picar entre comidas. Una opción saludable y deliciosa.",
                 scores: { "Crujiente": 5, "Suave": 1, "Intensidad Dulce": 4, "Tradicional": 4, "Textura Chiclosa": 2 },
-                imageUrl: "https://i.imgur.com/biRXFdJ.jpeg" 
+                imageUrl: "https://i.imgur.com/biRXFdJ.jpeg"
             },
             {
                 name: "Coricos",
@@ -566,7 +566,7 @@
                 appeal: "El acompañante perfecto para tu café de la mañana o el té de la tarde. Su sabor casero y tradicional es un apapacho al corazón.",
                 presentation: "Disfrutar en el desayuno o la merienda. Vienen en bolsitas de varias piezas, ideales para compartir.",
                 scores: { "Crujiente": 2, "Suave": 5, "Intensidad Dulce": 2, "Tradicional": 5, "Textura Chiclosa": 1 },
-                imageUrl: "https://i.imgur.com/ed3efw2.jpeg" 
+                imageUrl: "https://i.imgur.com/ed3efw2.jpeg"
             },
             {
                 name: "Empanadas",
@@ -574,7 +574,7 @@
                 appeal: "Su versatilidad las hace irresistibles. Con una gran variedad de rellenos, siempre hay una empanada para cada gusto.",
                 presentation: "Un postre individual o para llevar por charolas a tus eventos y reuniones familiares. ¡Siempre son un éxito!",
                 scores: { "Crujiente": 1, "Suave": 5, "Intensidad Dulce": 4, "Tradicional": 4, "Textura Chiclosa": 1 },
-                imageUrl: "https://i.imgur.com/V062cc4.jpeg" 
+                imageUrl: "https://i.imgur.com/V062cc4.jpeg"
             },
             {
                 name: "Coyotas",
@@ -582,7 +582,7 @@
                 appeal: "Un ícono de Sonora. La combinación de su masa hojaldrada o suave con el centro de dulce derretido es una experiencia que no te puedes perder.",
                 presentation: "Disfrutar calientitas con un vaso de leche o café. Vienen en cajas, perfectas para llevar como un regalo de Sonora.",
                 scores: { "Crujiente": 3, "Suave": 4, "Intensidad Dulce": 4, "Tradicional": 5, "Textura Chiclosa": 2 },
-                imageUrl: "https://i.imgur.com/jL01ugh.jpeg" 
+                imageUrl: "https://i.imgur.com/jL01ugh.jpeg"
             },
             {
                 name: "Cacahuates Garapiñados",
@@ -590,7 +590,7 @@
                 appeal: "Un snack adictivo que no podrás dejar de comer. El balance perfecto entre lo salado del cacahuate y el dulce del caramelo.",
                 presentation: "Comer mientras ves una película, en reuniones con amigos o simplemente para calmar un antojo.",
                 scores: { "Crujiente": 5, "Suave": 1, "Intensidad Dulce": 4, "Tradicional": 3, "Textura Chiclosa": 1 },
-                imageUrl: "https://i.imgur.com/tb6n7XB.jpeg" 
+                imageUrl: "https://i.imgur.com/tb6n7XB.jpeg"
             },
             {
                 name: "Melcochas",
@@ -598,7 +598,7 @@
                 appeal: "Un dulce tradicional con un sabor intenso a piloncillo y una textura muy divertida. A veces se le añaden nueces para un toque extra.",
                 presentation: "Disfrutar en pequeños trozos. Una golosina clásica que te hará recordar los sabores de antes.",
                 scores: { "Crujiente": 1, "Suave": 2, "Intensidad Dulce": 5, "Tradicional": 4, "Textura Chiclosa": 5 },
-                imageUrl: "https://i.imgur.com/Yx4oQT3.jpeg" 
+                imageUrl: "https://i.imgur.com/Yx4oQT3.jpeg"
             }
         ];
 
@@ -608,7 +608,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             const mobileMenuButton = document.getElementById('mobile-menu-button');
             const mobileMenu = document.getElementById('mobile-menu');
-            
+
             // Toggle mobile menu visibility
             mobileMenuButton.addEventListener('click', () => {
                 mobileMenu.classList.toggle('hidden');
@@ -631,8 +631,8 @@
                         <img src="${dulce.imageUrl}" alt="${dulce.name}" class="w-full card-image" onerror="this.onerror=null; this.src='https://placehold.co/300x220/EEEEEE/BDBDBD?text=Imagen+No+Disponible';">
                         <div class="p-6 relative z-10">
                             <h3 class="text-2xl font-bold mb-2 text-amber-900">${dulce.name}</h3>
-                            <p class="text-gray-600 mb-4 text-sm">${dulce.description.substring(0, 80)}...</p> 
-                            <span class="btn-primary text-white py-2 px-4 rounded-lg font-medium text-xs inline-block"> 
+                            <p class="text-gray-600 mb-4 text-sm">${dulce.description.substring(0, 80)}...</p>
+                            <span class="btn-primary text-white py-2 px-4 rounded-lg font-medium text-xs inline-block">
                                 Ver Detalles <i class="fas fa-arrow-right ml-1"></i>
                             </span>
                         </div>
@@ -647,7 +647,7 @@
             const modal = document.getElementById('modal');
             const closeModalButton = document.getElementById('close-modal');
             const modalImage = document.getElementById('modal-image');
-            
+
             // Elements for AI-powered suggestions in the modal
             const geminiSuggestionButton = document.getElementById('gemini-suggestion-button');
             const geminiLoader = document.getElementById('gemini-loader');
@@ -668,17 +668,17 @@
             const thematicBasketThemeInput = document.getElementById('thematic-basket-theme');
             const thematicBasketLoader = document.getElementById('thematic-basket-loader');
             const thematicBasketSuggestionsDiv = document.getElementById('thematic-basket-suggestions');
-            
+
             // Function to show the modal with details of a selected dulce
             const showModal = (dulce) => {
                 currentDulceForGemini = dulce; // Store for AI features
-                modalImage.src = dulce.imageUrl; 
+                modalImage.src = dulce.imageUrl;
                 modalImage.alt = `[Imagen de ${dulce.name}]`;
                 document.getElementById('modal-title').textContent = dulce.name;
                 document.getElementById('modal-description').textContent = dulce.description;
                 document.getElementById('modal-appeal').textContent = dulce.appeal;
                 document.getElementById('modal-presentation').textContent = dulce.presentation;
-                
+
                 // Reset AI suggestion areas
                 geminiSuggestionsDiv.classList.add('hidden');
                 geminiSuggestionsDiv.innerHTML = '';
@@ -713,11 +713,11 @@
                 loaderElement.classList.remove('hidden'); // Show loader
                 outputElement.classList.add('hidden');    // Hide previous output
                 outputElement.innerHTML = '';
-            
+
                 try {
                     // Simulate API call delay
-                    await new Promise(resolve => setTimeout(resolve, 1500)); 
-                    
+                    await new Promise(resolve => setTimeout(resolve, 1500));
+
                     let responseText = '';
                     // Generate simulated responses based on the prompt type
                     if (prompt.includes("maridajes")) {
@@ -727,7 +727,7 @@
                         <strong>Ocasiones Ideales (Simulación):</strong><br>
                         - Reuniones familiares y fiestas.<br>
                         - Para regalar un detalle auténtico de Sonora.`;
-                    } 
+                    }
                     else if (prompt.includes("leyenda")) {
                          responseText = `<strong>Leyenda de ${currentDulceForGemini.name} (Simulación):</strong><br>
                          Se cuenta en los pueblos de Sonora que la receta original de <i>${currentDulceForGemini.name}</i> fue un regalo de los ancestros, quienes mezclaron los ingredientes más puros de la tierra con el calor del desierto y el cariño de las abuelas. Cada bocado es un viaje a esas historias antiguas.`;
@@ -752,7 +752,7 @@
                     else {
                         responseText = "Sugerencia generada por nuestra IA (simulada) para este dulce especial.";
                     }
-                    
+
                     outputElement.innerHTML = responseText; // Display the response
                 } catch (error) {
                     console.error('Error en simulación de API:', error);
@@ -811,8 +811,8 @@
                     // Define color palettes for chart datasets
                     const colors = [
                         'rgba(180, 83, 9, 0.6)', 'rgba(217, 119, 6, 0.6)', 'rgba(245, 158, 11, 0.6)',
-                        'rgba(234, 179, 8, 0.6)', 'rgba(202, 138, 4, 0.6)', 'rgba(161, 98, 7, 0.6)', 
-                        'rgba(146, 64, 14, 0.6)'    
+                        'rgba(234, 179, 8, 0.6)', 'rgba(202, 138, 4, 0.6)', 'rgba(161, 98, 7, 0.6)',
+                        'rgba(146, 64, 14, 0.6)'
                     ];
                     const borderColors = [
                         'rgb(180, 83, 9)', 'rgb(217, 119, 6)', 'rgb(245, 158, 11)',
@@ -820,14 +820,14 @@
                         'rgb(146, 64, 14)'
                     ];
                     return {
-                        label: dulce.name, 
+                        label: dulce.name,
                         data: Object.values(dulce.scores), // Get scores for the dulce
-                        backgroundColor: colors[index % colors.length], 
+                        backgroundColor: colors[index % colors.length],
                         borderColor: borderColors[index % borderColors.length],
-                        borderWidth: 2, 
+                        borderWidth: 2,
                         pointBackgroundColor: borderColors[index % borderColors.length],
                         pointRadius: 4,
-                        pointHoverRadius: 7, 
+                        pointHoverRadius: 7,
                         tension: 0.1 // Slight curve to lines
                     }
                 })
@@ -835,20 +835,20 @@
 
             // Create the radar chart instance
             new Chart(ctx, {
-                type: 'radar', 
+                type: 'radar',
                 data: chartData,
                 options: {
-                    responsive: true, 
+                    responsive: true,
                     maintainAspectRatio: false,
                     plugins: {
-                        legend: { 
-                            position: 'top', 
-                            labels: { 
-                                font: { size: 11, family: 'Poppins' }, 
+                        legend: {
+                            position: 'top',
+                            labels: {
+                                font: { size: 11, family: 'Poppins' },
                                 color: '#4E443A', // var(--dark)
                                 usePointStyle: true,
                                 padding: 15
-                            } 
+                            }
                         },
                         tooltip: {
                             callbacks: {
@@ -859,7 +859,7 @@
                                     return label;
                                 }
                             },
-                            titleFont: { family: 'Poppins', weight: 'bold'}, 
+                            titleFont: { family: 'Poppins', weight: 'bold'},
                             bodyFont: { family: 'Poppins'},
                             padding: 10,
                             backgroundColor: 'rgba(253, 251, 245, 0.95)', // var(--light) with opacity
@@ -871,18 +871,18 @@
                     },
                     scales: {
                         r: { // Radial axis configuration
-                            angleLines: { color: 'rgba(78, 68, 58, 0.15)' }, 
+                            angleLines: { color: 'rgba(78, 68, 58, 0.15)' },
                             grid: { color: 'rgba(78, 68, 58, 0.15)' },
-                            pointLabels: { 
-                                font: { size: 12, family: 'Poppins', weight: '500' }, 
+                            pointLabels: {
+                                font: { size: 12, family: 'Poppins', weight: '500' },
                                 color: '#4E443A', // var(--dark)
                                 padding: 5
                             },
-                            ticks: { 
-                                beginAtZero: true, 
-                                max: 5, 
-                                stepSize: 1, 
-                                backdropColor: 'transparent', 
+                            ticks: {
+                                beginAtZero: true,
+                                max: 5,
+                                stepSize: 1,
+                                backdropColor: 'transparent',
                                 color: '#78716c', // Tailwind gray-500
                                 font: {family: 'Poppins', size: 10},
                                 z: 1 // Ensure ticks are above grid lines
@@ -897,7 +897,7 @@
                     }
                 }
             });
-            
+
             // Functionality for copying phone number to clipboard
             const copyButton = document.getElementById('copy-button');
             const phoneNumberText = document.getElementById('phone-number-text').textContent;
@@ -924,7 +924,7 @@
             function fallbackCopyTextToClipboard(text, feedbackElement) {
                 const textArea = document.createElement("textarea");
                 textArea.value = text;
-                
+
                 // Avoid scrolling to bottom
                 textArea.style.top = "0";
                 textArea.style.left = "0";
@@ -958,35 +958,34 @@
             // Smooth scroll functionality for all anchor links starting with '#'
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function (e) {
+                    e.preventDefault(); // Prevent default jump behavior for all anchor links.
+
                     const targetId = this.getAttribute('href');
 
-                    // Check if the href is more than just "#" (e.g., "#section1")
-                    if (targetId && targetId.length > 1) {
-                        try {
-                            const targetElement = document.querySelector(targetId);
-                            if (targetElement) {
-                                e.preventDefault(); // Prevent default jump only if we found a target and are scrolling
-                                targetElement.scrollIntoView({
-                                    behavior: 'smooth'
-                                });
-                            } else {
-                                // Optional: Log if a target for a specific ID isn't found, default browser behavior will apply
-                                // console.warn(`Smooth scroll: Target element for selector '${targetId}' not found.`);
-                            }
-                        } catch (error) {
-                            // This catch block handles errors if targetId is a malformed selector,
-                            // though the original error was specifically for targetId === "#".
-                            console.error(`Smooth scroll: Error with selector '${targetId}'.`, error);
-                        }
-                    } else if (targetId === '#') {
-                        // For links that are just href="#", prevent the default jump.
-                        // Optionally, scroll to the top smoothly.
-                        e.preventDefault();
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                        // console.log("Smooth scroll: href='#' clicked, scrolling to top.");
+                    // If href is just "#", scroll to the top of the page.
+                    if (targetId === '#') {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                        return;
                     }
-                    // If targetId is null, empty, or not handled above,
-                    // e.preventDefault() hasn't been called, so default browser behavior for the link will apply.
+
+                    // For all other hrefs, try to find the element.
+                    try {
+                        const targetElement = document.querySelector(targetId);
+                        // If the element exists, scroll to it smoothly.
+                        if (targetElement) {
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth'
+                            });
+                        }
+                        // If targetElement is null (not found), do nothing.
+                        // The default jump has already been prevented.
+                    } catch (error) {
+                        // This catch block handles cases where targetId is not a valid CSS selector.
+                        console.error(`Smooth scroll: Error with selector '${targetId}'.`, error);
+                    }
                 });
             });
         });
